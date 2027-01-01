@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mtsanga</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/"><svg viewBox="0 0 40 28" aria-hidden="true"><path d="M2 18q6-8 12 0t12 0 12 0M2 25q6-8 12 0t12 0 12 0" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/><circle cx="28" cy="7" r="5" fill="var(--sun)"/></svg>Mtsanga</a>
+  <form class="search" role="search"><input id="q" type="search" placeholder="Chercher une vidéo, une chaîne" aria-label="Rechercher"><button>Chercher</button></form>
+  <div class="tools"><label class="btn add">Ajouter une vidéo<input id="file" type="file" accept="video/*" hidden></label><button class="btn ghost" data-act="theme">Thème</button></div>
+</header>
+<nav class="tabs" aria-label="Navigation"></nav>
+<main id="app" tabindex="-1"></main>
+<div id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
